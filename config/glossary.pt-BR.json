@@ -1,0 +1,48 @@
+{
+  "entries": [
+    {
+      "canonical": "IA de transcrição",
+      "aliases": ["Iade transcrição", "IAde transcrição"]
+    },
+    {
+      "canonical": "B2C",
+      "aliases": ["bitucir", "B dois C", "B dois cê"]
+    },
+    {
+      "canonical": "ChatGPT",
+      "aliases": ["shot e a pt", "chat e pt", "chat g p t"]
+    },
+    {
+      "canonical": "Where Like",
+      "aliases": ["warlike", "war like"]
+    },
+    {
+      "canonical": "WhatsApp",
+      "aliases": ["Whatsapp", "Whats App"]
+    },
+    {
+      "canonical": "YouTube",
+      "aliases": ["Youtube", "You Tube"]
+    },
+    {
+      "canonical": "DevOps",
+      "aliases": ["Devops", "dev ops"]
+    },
+    {
+      "canonical": "SaaS",
+      "aliases": ["sas", "saas"]
+    },
+    {
+      "canonical": "NLP",
+      "aliases": ["n l p"]
+    },
+    {
+      "canonical": "NLQ",
+      "aliases": ["n l q"]
+    },
+    {
+      "canonical": "PRD",
+      "aliases": ["p r d"]
+    }
+  ]
+}

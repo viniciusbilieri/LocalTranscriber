@@ -1,0 +1,1 @@
+"""Local speaker diarization adapters."""
